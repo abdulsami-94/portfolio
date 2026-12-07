@@ -115,3 +115,24 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/abdulsami-94/marquee",
   },
 ];
+
+export const education = {
+  degree: "Bachelor of Computer Applications (BCA)",
+  college: "ASM's College of Commerce, Science and Information Technology (CSIT)",
+  university: "Savitribai Phule Pune University",
+  universityUrl: "https://en.wikipedia.org/wiki/Savitribai_Phule_Pune_University",
+  period: "2024-2027",
+  semesters: [
+    { label: "Semester 1", sgpa: 8.64 },
+    { label: "Semester 2", sgpa: 8.55 },
+    { label: "Semester 3", sgpa: 8.36 },
+    { label: "Semester 4", sgpa: 8.27 },
+  ],
+} as const;
+
+export const contact = {
+  email: "abdulsamishaikh232@gmail.com",
+  linkedin: "https://www.linkedin.com/in/abdul-sami-shaikh-0b95792b6",
+  github: "https://github.com/abdulsami-94",
+  resume: "/resume.pdf",
+} as const;

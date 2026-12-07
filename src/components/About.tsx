@@ -9,7 +9,7 @@ export default function About() {
             <div className="grid gap-10 md:grid-cols-[1fr_2fr] md:gap-16">
                 <div>
                     <p className="eyebrow">About</p>
-                    <h2 className="mt-4 text-4xl md:text-5xl">{about.heading}</h2>
+                    <h2 className="mt-4 text-5xl md:text-7xl">{about.heading}</h2>
                 </div>
 
                 <div className="space-y-6 text-lg text-muted">

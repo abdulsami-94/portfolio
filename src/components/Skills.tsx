@@ -7,7 +7,7 @@ export default function Skills() {
       className="container-page section scroll-mt-16 border-t border-border"
     >
       <p className="eyebrow">Skills</p>
-      <h2 className="mt-4 text-4xl md:text-5xl">{skills.heading}</h2>
+      <h2 className="mt-4 text-5xl md:text-7xl">{skills.heading}</h2>
 
       <div className="mt-12 grid gap-10 md:grid-cols-3">
         {skills.groups.map((group) => (
