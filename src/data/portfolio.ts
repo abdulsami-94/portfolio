@@ -85,7 +85,6 @@ export const projects: Project[] = [
     tagline: "A movie discovery and watchlist app",
     description:
       "Marquee lets you browse popular movies, search for any title, read the details, and build a personal watchlist.",
-    // TODO: rewrite in your own words
     problem:
       "Finding something to watch and remembering it later usually means scattered notes and tabs. Marquee keeps discovery and your watchlist in one place.",
     features: [
