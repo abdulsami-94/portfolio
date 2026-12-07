@@ -19,7 +19,7 @@ export default function Skills() {
               {group.items.map((item) => (
                 <li
                   key={item}
-                  className="rounded-full border border-border px-3 py-1 text-sm"
+                  className="rounded-full border border-border px-3 py-1 text-sm transition-colors duration-200 hover:border-accent/60 hover:bg-accent/10"
                 >
                   {item}
                 </li>
