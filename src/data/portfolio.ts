@@ -3,6 +3,11 @@ export type NavLink = {
     href: string;
 };
 
+export type SocialLink = {
+    label: string;
+    href: string;
+};
+
 export const siteConfig = {
     name: "Abdul Sami",
     shortName: "AS",
