@@ -1,13 +1,17 @@
-import { navLinks } from "../data/portfolio";
 import Hero from "../components/Hero";
 import About from "../components/About";
+import Skills from "../components/Skills";
+import { navLinks } from "../data/portfolio";
+
+const built = ["#about", "#skills"];
 
 export default function Home() {
   return (
     <main>
       <Hero />
       <About />
-      
+      <Skills />
+
       {navLinks.map((link) => (
         <section
           key={link.href}

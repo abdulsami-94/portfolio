@@ -38,3 +38,30 @@ export const about = {
         "Marquee, a movie watchlist app, is my most complete project so far. I'm looking for a junior frontend role where I can keep learning on a real team.",
     ],
 };
+
+export type SkillGroup = {
+    title: string;
+    description: string;
+    items: string[];
+};
+
+export const skills = {
+  heading: "What I work with",
+  groups: [
+    {
+      title: "Comfortable with",
+      description: "Things I've built with and can explain.",
+      items: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS", "Git & GitHub"],
+    },
+    {
+      title: "Working knowledge",
+      description: "Used in projects, still sharpening.",
+      items: ["Next.js", "TypeScript", "REST APIs"],
+    },
+    {
+      title: "Currently learning",
+      description: "What I'm focusing on next.",
+      items: ["Testing", "Accessibility", "Performance"],
+    },
+  ] satisfies SkillGroup[],
+};
