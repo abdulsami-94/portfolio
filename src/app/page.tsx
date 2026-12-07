@@ -1,9 +1,10 @@
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Skills from "../components/Skills";
+import Projects from "../components/Projects";
 import { navLinks } from "../data/portfolio";
 
-const built = ["#about", "#skills"];
+const built = ["#about", "#skills", "#projects"];
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <About />
       <Skills />
+      <Projects />
 
       {navLinks.map((link) => (
         <section

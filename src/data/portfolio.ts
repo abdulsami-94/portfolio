@@ -65,3 +65,53 @@ export const skills = {
     },
   ] satisfies SkillGroup[],
 };
+
+export type Project = {
+  name: string;
+  tagline: string;
+  description: string;
+  problem: string;
+  features: string[];
+  stack: string[];
+  challenge: { problem: string; solution: string };
+  screenshots: { src: string; alt: string }[];
+  liveUrl: string;
+  repoUrl: string;
+};
+
+export const projects: Project[] = [
+  {
+    name: "Marquee",
+    tagline: "A movie discovery and watchlist app",
+    description:
+      "Marquee lets you browse popular movies, search for any title, read the details, and build a personal watchlist.",
+    // TODO: rewrite in your own words
+    problem:
+      "Finding something to watch and remembering it later usually means scattered notes and tabs. Marquee keeps discovery and your watchlist in one place.",
+    features: [
+      "Browse popular movies",
+      "Search movies by title",
+      "View full movie details",
+      "Add and remove movies from a watchlist",
+      "Watchlist saved in browser storage",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "TMDB API"],
+    challenge: {
+      problem:
+        "The search bar sometimes triggered unwanted navigation to the /search page when the user navigated between routes, even without entering a new search query.",
+      solution: "Refined the search behavior so navigation only occurs after actual user input. Used a React ref to track pathname changes, initialized the input from URL search parameters, handled Enter as an immediate search action, and prevented unwanted redirects when clearing the input on other pages.",
+    },
+    screenshots: [
+      {
+        src: "/images/marquee/homePage.png",
+        alt: "Marquee homepage showing a grid of popular movies",
+      },
+      {
+        src: "/images/marquee/singleMovieDetails.png",
+        alt: "Marquee movie details page for a single film",
+      },
+    ],
+    liveUrl: "https://marquee-wine-ten.vercel.app",
+    repoUrl: "https://github.com/abdulsami-94/marquee",
+  },
+];
