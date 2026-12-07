@@ -1,8 +1,13 @@
 import { navLinks } from "../data/portfolio";
+import Hero from "../components/Hero";
+import About from "../components/About";
 
 export default function Home() {
   return (
     <main>
+      <Hero />
+      <About />
+      
       {navLinks.map((link) => (
         <section
           key={link.href}
