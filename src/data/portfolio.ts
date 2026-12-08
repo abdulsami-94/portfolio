@@ -127,8 +127,8 @@ export const education = {
   universityUrl: "https://en.wikipedia.org/wiki/Savitribai_Phule_Pune_University",
   period: "2024-2027",
   semesters: [
-    { label: "Semester 1", sgpa: 8.64 },
-    { label: "Semester 2", sgpa: 8.55 },
+    { label: "Semester 1", sgpa: 8.55 },
+    { label: "Semester 2", sgpa: 8.64 },
     { label: "Semester 3", sgpa: 8.36 },
     { label: "Semester 4", sgpa: 8.27 },
   ],
